@@ -1,7 +1,7 @@
 {
   "cafe": "Murft Cafe",
-  "updatedAt": "2026-12-07T02:34:56.118Z",
-  "total": 11,
+  "updatedAt": "2026-12-07T05:02:57.279Z",
+  "total": 12,
   "supporters": [
     {
       "id": "d1bc1b91-4922-4aba-8122-be808b5299ba",
@@ -9,6 +9,13 @@
       "tier": "Michi Legendario",
       "cents": 3500,
       "since": "2026-10-31"
+    },
+    {
+      "id": "15445495-9555-4da5-a3e0-df6abe379af7",
+      "name": "Yashi",
+      "tier": "Michi Dorado",
+      "cents": 2000,
+      "since": "2026-12-07"
     },
     {
       "id": "119b016d-c855-44c9-b6ea-5db0e2cba33f",
