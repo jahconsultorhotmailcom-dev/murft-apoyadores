@@ -1,7 +1,7 @@
 {
   "cafe": "Murft Cafe",
-  "updatedAt": "2026-12-07T05:33:58.897Z",
-  "total": 13,
+  "updatedAt": "2026-12-07T14:59:18.987Z",
+  "total": 14,
   "supporters": [
     {
       "id": "d1bc1b91-4922-4aba-8122-be808b5299ba",
@@ -90,6 +90,13 @@
     {
       "id": "2e2c9ce5-a8ab-4bed-8ced-03efde5257ec",
       "name": "nelkyos",
+      "tier": "Huella amiga (propina)",
+      "cents": 100,
+      "since": "2026-12-07"
+    },
+    {
+      "id": "19f3ee0a-9cb2-4bef-8589-9076f42f04ae",
+      "name": "SamyNekoUwU",
       "tier": "Huella amiga (propina)",
       "cents": 100,
       "since": "2026-12-07"
