@@ -1,7 +1,7 @@
 {
   "cafe": "Murft Cafe",
-  "updatedAt": "2026-12-07T02:05:33.058Z",
-  "total": 10,
+  "updatedAt": "2026-12-07T02:34:56.118Z",
+  "total": 11,
   "supporters": [
     {
       "id": "d1bc1b91-4922-4aba-8122-be808b5299ba",
@@ -55,6 +55,13 @@
     {
       "id": "e785b08b-7499-478a-8aa7-eb1ba453fa43",
       "name": "El_Donut_Con_Leche",
+      "tier": "Amante del Cafe",
+      "cents": 500,
+      "since": "2026-12-07"
+    },
+    {
+      "id": "f1563690-0507-48ab-8024-99afbc33d9d0",
+      "name": "good2607",
       "tier": "Amante del Cafe",
       "cents": 500,
       "since": "2026-12-07"
