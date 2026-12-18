@@ -1,7 +1,7 @@
 {
   "cafe": "Murft Cafe",
-  "updatedAt": "2026-12-13T02:25:36.193Z",
-  "total": 16,
+  "updatedAt": "2026-12-18T02:06:18.472Z",
+  "total": 17,
   "supporters": [
     {
       "id": "d1bc1b91-4922-4aba-8122-be808b5299ba",
@@ -114,6 +114,13 @@
       "tier": "Huella amiga (propina)",
       "cents": 100,
       "since": "2026-12-07"
+    },
+    {
+      "id": "b7d1d40b-57de-4d3e-b354-344a3347bb91",
+      "name": "Nombre Apellido",
+      "tier": "Huella amiga (propina)",
+      "cents": 100,
+      "since": "2026-12-18"
     }
   ],
   "tiers": {
